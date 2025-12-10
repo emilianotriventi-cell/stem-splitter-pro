@@ -1,0 +1,8 @@
+streamlit
+pydub
+yt-dlp
+demucs
+torch
+torchaudio
+ffmpeg-python
+numpy

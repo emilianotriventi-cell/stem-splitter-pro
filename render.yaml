@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: stem-splitter-pro
+    env: python
+    region: frankfurt  # Puoi cambiare regione se vuoi
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "streamlit run app.py --server.port $PORT --server.address 0.0.0.0"
+    plan: starter
+    autoDeploy: true
+
